@@ -1,0 +1,6 @@
+# 人脸识别系统 - 轻量版依赖
+# 注意：必须使用 opencv-contrib-python（包含人脸识别模块）
+
+opencv-contrib-python>=4.5.0
+numpy>=1.20.0
+Pillow>=8.0.0
